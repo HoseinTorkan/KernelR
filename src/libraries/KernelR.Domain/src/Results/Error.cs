@@ -1,4 +1,4 @@
-namespace KernelR.Domain.Results;
+namespace KernelR.Results;
 
 /// <summary>
 /// Represents an error that describes the failure of an operation.

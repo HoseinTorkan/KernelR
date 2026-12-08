@@ -7,15 +7,13 @@
         <Nullable>enable</Nullable>
         <ImplicitUsings>enable</ImplicitUsings>
 
-        <GenerateDocumentationFile>true</GenerateDocumentationFile>
         <IsPackable>false</IsPackable>
     </PropertyGroup>
 
     <!--Package Projects Settings-->
     <PropertyGroup Condition=
-                   "!($(MSBuildProjectName.EndsWith('.Tests'))
-                   Or $(MSBuildProjectName.EndsWith('.UnitTests'))
-                   Or $(MSBuildProjectName.EndsWith('.E2ETests')))">
+                   "'$(MSBuildProjectName)' == 'KernelR.Domain'
+                   Or '$(MSBuildProjectName)' == 'KernelR.Application'">
         
         <IsPackable>true</IsPackable>
         <Authors>HoseinTorkan</Authors>
@@ -30,11 +28,14 @@
         <AnalysisMode>Recommended</AnalysisMode>
         <AnalysisLevel>latest</AnalysisLevel>
         <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+        
         <GenerateDocumentationFile>false</GenerateDocumentationFile>
         <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
         <NoWarn>
             $(NoWarn);
-            CA1711; <!--Warning text: Identifiers should not have incorrect suffix-->
+            CA1711; <!-- Allows domain-specific naming conventions without requiring incorrect suffixes. -->
+            IDE0011; <!-- Allows omitting braces for single-line control-flow statements. -->
+            IDE0060; <!-- Allows unused parameters when required by API contracts or framework conventions. -->
         </NoWarn>
 
         <IncludeSymbols>false</IncludeSymbols>

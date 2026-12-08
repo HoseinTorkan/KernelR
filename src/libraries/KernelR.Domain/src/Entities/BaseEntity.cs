@@ -129,6 +129,6 @@ public abstract class BaseEntity<TId> :
     /// <see langword="true"/> if both entities are not equal; otherwise,
     /// <see langword="false"/>.
     /// </returns>
-    public static bool operator !=(BaseEntity<TId>? left, BaseEntity<TId>? right) =>
-        !object.Equals(left, right);
+    public static bool operator !=(BaseEntity<TId>? left, BaseEntity<TId>? right)
+        => !object.Equals(left, right);
 }

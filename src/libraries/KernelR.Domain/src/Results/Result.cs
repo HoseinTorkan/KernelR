@@ -1,6 +1,6 @@
 using System.Diagnostics.CodeAnalysis;
 
-namespace KernelR.Domain.Results;
+namespace KernelR.Results;
 
 /// <summary>
 /// Represents the outcome of an operation that either succeeds or fails.

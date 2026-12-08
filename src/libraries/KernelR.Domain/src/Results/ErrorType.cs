@@ -1,5 +1,5 @@
 
-namespace KernelR.Domain.Results;
+namespace KernelR.Results;
 
 /// <summary>
 /// Defines the category of an error, indicating its nature.

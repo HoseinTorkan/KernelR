@@ -1,5 +1,4 @@
-using KernelR.Domain.Results;
-using KernelR.Domain.ValueObjects;
+using KernelR.Domain.ValueObjects.Abstraction;
 
 namespace KernelR.Domain.StronglyTypedIds;
 
@@ -54,7 +53,7 @@ public interface IStronglyTypedId<TSelf, TValue> :
     /// as it validates the input (e.g., rejecting <c>Guid.Empty</c>) and returns a <c>Result</c>
     /// instead of throwing an exception.
     /// </remarks>
-    static abstract Result<TSelf> Create(TValue value);
+    //static abstract Result<TSelf> Create(TValue value);
 
     /// <summary>
     /// Generates a new, unique identifier (e.g., using <c>Guid.NewGuid()</c>).

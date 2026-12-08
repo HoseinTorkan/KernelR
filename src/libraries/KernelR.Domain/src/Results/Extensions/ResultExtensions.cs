@@ -1,6 +1,6 @@
 using System.Diagnostics.CodeAnalysis;
 
-namespace KernelR.Domain.Results.Extensions;
+namespace KernelR.Results.Extensions;
 
 /// <summary>
 /// Provides extension methods to extract values from <see cref="Result{T}"/> instances.

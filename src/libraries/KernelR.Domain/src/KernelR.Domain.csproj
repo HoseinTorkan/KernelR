@@ -30,6 +30,12 @@
         <None Include="../docs/**/*.md" Pack="true" PackagePath="Documents/%(RecursiveDir)" />
     </ItemGroup>
 
+    <ItemGroup>
+      <Compile Remove="Specifications\**" />
+      <EmbeddedResource Remove="Specifications\**" />
+      <None Remove="Specifications\**" />
+    </ItemGroup>
+
     <!--<PropertyGroup Condition="'$(Configuration)' == 'Debug'">
         <EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
         <CompilerGeneratedFilesOutputPath>$(BaseIntermediateOutputPath)Generated</CompilerGeneratedFilesOutputPath>
